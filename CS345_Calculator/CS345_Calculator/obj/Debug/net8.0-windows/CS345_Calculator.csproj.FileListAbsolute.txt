@@ -1,0 +1,17 @@
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\CS345_Calculator.Form1.resources
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\CS345_Calculator.csproj.GenerateResource.cache
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\CS345_Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\CS345_Calculator.AssemblyInfoInputs.cache
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\CS345_Calculator.AssemblyInfo.cs
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\CS345_Calculator.csproj.CoreCompileInputs.cache
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\CS345_Calculator.sourcelink.json
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\bin\Debug\net8.0-windows\CS345_Calculator.exe
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\bin\Debug\net8.0-windows\CS345_Calculator.deps.json
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\bin\Debug\net8.0-windows\CS345_Calculator.runtimeconfig.json
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\bin\Debug\net8.0-windows\CS345_Calculator.dll
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\bin\Debug\net8.0-windows\CS345_Calculator.pdb
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\CS345_Calculator.dll
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\refint\CS345_Calculator.dll
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\CS345_Calculator.pdb
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\CS345_Calculator.genruntimeconfig.cache
+C:\Users\Jamiel Kyne Pinca\source\repos\CS345_Calculator\CS345_Calculator\obj\Debug\net8.0-windows\ref\CS345_Calculator.dll
